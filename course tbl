@@ -1,0 +1,16 @@
+CREATE TABLE Course (
+    Course_ID NUMBER PRIMARY KEY,
+    Course_Name VARCHAR2(100),
+    Duration_Months NUMBER,
+    Instructor_Name VARCHAR2(50),
+    Fee NUMBER(10,2)
+);
+
+INSERT INTO Course (Course_ID, Course_Name, Duration_month, Instructor_name,fee)VALUES
+ (1, 'Database Management System', 4, 'Prof. Ali Khan', 15000.00),
+
+ (2, 'Web Development', 6, 'Miss Sara Ahmed', 20000.00),
+
+(3, 'Artificial Intelligence', 5, 'Dr. Usman Malik', 25000.00),
+
+(4, 'Cyber Security', 3, 'Sir Ahsan Raza', 18000.00);
